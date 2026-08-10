@@ -2,7 +2,6 @@
 1) Download latest one from https://playnite.link/addons.html#UnifiedDownloadManager.
 
 
-
 You can skip all following steps if you already have non-portable Heroic Launcher installed
 
 ### Comet (needed for leaderboards, multiplayer and achievements)

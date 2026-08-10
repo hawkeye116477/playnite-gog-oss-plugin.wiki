@@ -1,4 +1,9 @@
-You can skip all steps if you already have non-portable Heroic Launcher installed
+### Unified Download Manager plugin (needed for displaying download progress)
+1) Download latest one from https://playnite.link/addons.html#UnifiedDownloadManager.
+
+
+
+You can skip all following steps if you already have non-portable Heroic Launcher installed
 
 ### Comet (needed for leaderboards, multiplayer and achievements)
 1) Download latest Comet for your platform from https://github.com/imLinguin/comet/releases/latest.
